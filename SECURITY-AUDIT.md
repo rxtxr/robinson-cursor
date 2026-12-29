@@ -1,8 +1,16 @@
 # Security Audit — robinson-cursor
 
-**Date:** 2026-10-27
+**Date:** 2026-12-29
 **Previous audit:** 2026-07-11
 **Tool versions:** npm audit, manual code review
+
+---
+
+## Weekly re-scan 2026-12-29
+
+Current npm audit (root): 2 critical (astro, vite), 15 high, 2 moderate, 1 low. astro 6.4.8 → 7.5.4 (1 major behind) fixes the critical RCE/auth-bypass advisories. No secrets found. Slight increase in high count vs. last week (13 → 15).
+
+Unchanged items below are carried over from the 2026-10-27 detailed report. Earlier weekly audit PRs remain open and unmerged.
 
 ---
 
